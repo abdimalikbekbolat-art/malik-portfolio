@@ -1,0 +1,112 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #9ea3a5;
+    color: #333333;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1,h2,h3{
+    color: #2c3e50;
+}
+h1{
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+nav {
+    background-color: #2c3e50;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+}
+nav a{
+    color:#ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 10px;
+}
+nav a:hover{
+    color: #1abc9c;
+}
+section{
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+    th,td{
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+    th{
+        background-color: #4e8fcf;
+        color: #2c3e50;
+    }
+    button:hover{
+        background-color: #16a085;
+    }
+    .profile-container {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .profile-avatar {
+        border-radius: 25%;
+        border: 3px solid #1abc9c;
+        flex-shrink: 0;
+    }
+    @media (max-width: 600px) {
+        nav {
+            flex-direction: column;
+            text-align: center;
+            gap: 10px;
+        }
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    table {
+        display: block;
+        overflow: auto;
+    }
+}
+    nav a {
+        transition: color 0.3s ease;
+    }
+    button {
+        transition: background-color 0.3 ease, transform 0.2 ease;
+    }
+    button:active {
+        transform: scale(0.95);
+    }
+    section {
+        transition: transform 0.3 ease, box-shadow 0.3 ease;
+    }
+    section:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+    body.dark-theme {
+        background-color: #1e272e; 
+        color: #f5F6fa;
+    }
+    body.dark-theme section {
+        background-color: #2f3640;
+        color: #f5F6fa;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+    body.dark-theme h1, body.dark-theme h2, body.dark-theme h3, body.dark-theme th {
+        color: #00d2d3;
+    }
+    body.dark-theme th {
+        background-color: #3d3d3d;
+    }
